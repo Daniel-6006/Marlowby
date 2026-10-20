@@ -1,3 +1,15 @@
+.box {
+  width: 200px;
+  height: 450px;
+  background-color: #fef0dc;
+  border: 2px solid red;
+  padding: 10px;
+  margin: 10px;
+  border-radius:15px;
+}
+
+
+/* Above put new changes for css styles*/
 :root {
   --primary: #e8281a;
   --secondary: #f6a623;
