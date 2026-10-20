@@ -921,34 +921,68 @@
       </section>
 	  
       <!-- Subscription FORM -->
-      <section id="reservation">
-         <div class="container">
-            <div class="text-center mb-5" data-aos="fade-up">
-               <span class="slbl">Subscription plans</span>
-               <h2 class="stitle">1, 2, 3,<span> Box plans </span></h2>
-               <div class="sline"></div>
-               <p class="stxt">Choose the subscription plan that best fits your needs and enjoy our delicious meals delivered to your door.</p>
-               <div class="subscription-plans">
-                  <div class="box">
-                     <p class="1box"> 1 Box Plan - $14.99/Month</p>
-                           <p> Includes:
-                              <ul> 
-                                 <li>2 recipes for Breakfast, Lunch, & Dinner from our most popular cities</li> <br>
-                                 <li> 2 snacks that define the cities culutral aspects </li><br>                                
-                                  <li> 1 Dessert that defines the city </li>
-                              </ul>
-                           </p>   
-                  </div>
+      <section id="reservation" class="py-5"> <!-- Added py-5 for vertical spacing -->
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="slbl">Subscription plans</span>
+            <h2 class="stitle">1, 2, 3, <span>Box plans</span></h2>
+            <div class="sline"></div>
+            <p class="stxt">Choose the subscription plan that best fits your needs and enjoy our delicious meals delivered to your door.</p>
+        </div>
+        
+        <div class="subscription-plans mb-5">
+            <div class="row g-4 justify-content-center">
+                <!-- 1 Box Plan -->
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="box p-2 border  h-100">
+                        <p class="fw-bold">1 Box Plan - $14.99/Month</p>
+                        <p> From 1 city of your choice, the box includes:</p>
+                        <ul> 
+                            <li>2 recipes for Breakfast, Lunch, & Dinner from our most popular cities</li>
+                            <li>2 snacks that define the cities' cultural aspects</li>
+                            <li>1 Dessert that defines the city</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 2 Box Plan -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
+                    <div class="box p-2 border h-100">
+                        <p class="fw-bold">2 Box Plan - $29.99/Month</p>
+                        <p>From 2 cities of your choice, the box includes:</p>
+                        <ul> 
+                            <li>4 recipes for Breakfast, Lunch, & Dinner from our most popular cities</li>
+                            <li>4 snacks that define the cities' cultural aspects</li>
+                            <li>2 Desserts that define the city</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 3 Box Plan -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="box p-2 border  h-100">
+                        <p class="fw-bold">3 Box Plan - $44.99/Month</p>
+                        <p>From 3 cities of your choice, the box includes:</p>
+                        <ul> 
+                            <li>6 recipes for Breakfast, Lunch, & Dinner from our most popular cities</li>
+                            <li>6 snacks that define the cities' cultural aspects</li>
+                            <li>3 Desserts that define the city</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-            <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="100">
-               <div class="col-md-8">
-                        <button class="btn btn-primary" type="submit">Subscribe</button>
-                     </div>
-                  </form>
-               </div>
+        </div>
+
+        <!-- Subscribe Button / Form -->
+        <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="150">
+            <div class="col-md-4 text-center">
+                <form>
+                    <button class="btn btn-primary w-100 py-2" type="submit">Subscribe</button>
+                </form>
             </div>
-         </div>
-      </section>
+        </div>
+    </div>
+</section>
 	  
       <!-- BLOG -->
       <section id="blog">

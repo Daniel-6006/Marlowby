@@ -4,8 +4,11 @@
   background-color: #fef0dc;
   border: 2px solid red;
   padding: 10px;
-  margin: 10px;
   border-radius:15px;
+  float: left;
+  margin: 5px;
+  justify-content: center;
+  align-items: center;
 }
 
 
