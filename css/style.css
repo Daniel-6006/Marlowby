@@ -9,6 +9,12 @@
   margin: 5px;
   justify-content: center;
   align-items: center;
+  transition: transform 1s ease;
+  transform: scale(1);
+}
+
+.box:hover {
+  transform: scale(1.25);
 }
 
 
