@@ -23,3 +23,13 @@ const shipping = 4.95;
 const tax = 1.84;
 const discount = code === "DISCOUNT10"? subtotal*0.10:0;
 
+document.querySelector("#grand-total").textContent='$${(subtotal + shipping + tax - discount).toFixed(2)}';
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault(); 
+  if(!form.reportValidity())return;
+
+  const button = document.querySelector("#place-order");
+  button.disabled = true;
+  button.textContent="Placing Order...";
+});
