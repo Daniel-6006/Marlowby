@@ -22,6 +22,22 @@
         <section>
             <h2>Payment</h2>
             <label><input type="radio" name="payment" value="card" checked> Credit card</label>
+            <label><input type="radio" name="payment" value="paypal" checked>PayPal</label>
+            <div id="card-fields">
+                <!--Cardnumber, expiry,CVV, and Name fields-->
+            </div>
         </section>
+        <button id="place-order" type="submit">Place order</button>
+        <p id="form-message" role="status"></p>
     </form>
+    <aside class="summary">
+        <h2>Your order</h2>
+        <!--Itemized items and totals-->
+        <form id="promo-form">
+            <label for="promo-code">Promo code</label>
+            <input id="promo-code">
+            <button>Apply</button>
+        </form>
+        <p>Total:<span id="grand-total">$29.79</span></p>
+    </aside>
 </main>
