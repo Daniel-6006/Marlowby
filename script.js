@@ -32,4 +32,12 @@ form.addEventListener("submit", (event) => {
   const button = document.querySelector("#place-order");
   button.disabled = true;
   button.textContent="Placing Order...";
+
+  // demo behavior only: doesnt process real payments
+  window.setTimeout(() => {
+    button.disabled = false;
+    button.textContent="Place Order";
+    document.querySelector("#form-message").textContent="Order placed! Thank you for your purchase.";
+}, 900);
+
 });

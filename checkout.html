@@ -1,0 +1,27 @@
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
+<main class="checkout">
+    <form id="checkout-form">
+        <section>
+            <h2>Contact Information</h2>
+            <label>Email
+                <input name="email"type="email" autocomplete="email" required>
+            </label>
+        </section>
+        <section>
+            <h2>Billing adress</h2>
+            <label>
+                <input id="same-as-shipping" type ="checkbox" checked>
+                Same as shipping
+            </label>
+            <div id="billing-fields" hidden>
+                <!-- Billing Adress inputs -->
+            </div>
+        </section>
+        <section>
+            <h2>Payment</h2>
+            <label><input type="radio" name="payment" value="card" checked> Credit card</label>
+        </section>
+    </form>
+</main>
