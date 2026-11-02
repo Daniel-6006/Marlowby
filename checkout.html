@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="checkout">
+        <form id="checkout-form">
+            <section>
+                <h2>Contact Information</h2>
+                <label>Email
+                    <input name="email"type="email" autocomplete="email" required>
+                </label>
+            </section>
+            <section>
+                <h2>Choose your subscription</h2>
+                <label>
+                    <input type="radio" name="plan" value="starter" checked>
+                    Road trip enthusiast — $14.99/month
+                    <ul> 
+                        <li>2 recipes for Breakfast, Lunch, & Dinner</li>
+                        <li>2 small peices of art from native artists</li>
+                        <li>1 Record from a city native</li>
+                        <li>1 Souvenir</li>
+                    </ul>
+                </label>
+                <label>
+                    <input type="radio" name="plan" value="plus">
+                    Part-time explorer — $29.99/month
+                    <ul>
+                        <li>4 recipes for Breakfast, Lunch, & Dinner</li>
+                        <li>4 small peices of art from native artists</li>
+                        <li>2 Records from city natives</li>
+                        <li>2 Souvenirs</li>
+                    </ul>
+                </label>
+                <label>
+                    <input type="radio" name="plan" value="premium">
+                    Permanent Navigator — $44.99/month
+                    <ul>
+                        <li>6 recipes for Breakfast, Lunch, & Dinner</li>
+                        <li>6 small peices of art from native artists</li>
+                        <li>3 Records from city natives</li>
+                        <li>3 Souvenirs</li>
+                    </ul>
+                </label>
+            </section>
+            <section>
+                <h2>Billing adress</h2>
+                <label>
+                    <input id="same-as-shipping" type ="checkbox" checked>
+                    Same as shipping
+                </label>
+                <div id="billing-fields" hidden>
+                    <!-- Billing Adress inputs -->
+                </div>
+            </section>
+            <section>
+                <h2>Payment</h2>
+                <label><input type="radio" name="payment" value="card" checked> Credit card</label>
+                <label><input type="radio" name="payment" value="paypal" checked>PayPal</label>
+                <div id="card-fields">
+                    <!--Cardnumber, expiry,CVV, and Name fields-->
+                </div>
+            </section>
+            <button id="place-order" type="submit">Place order</button>
+            <p id="form-message" role="status"></p>
+        </form>
+        <aside class="summary">
+            <h2>Your order</h2>
+            <p id="selected-plan">Starter subscription</p>
+            <form id="promo-form">
+                <label for="promo-code">Promo code</label>
+                <input id="promo-code">
+                <button>Apply</button>
+            </form>
+            <p>Total: <span id="grand-total"></span></p>
+        </aside>
+    </main>    
+</body>
+</html>
+
+
+
+
