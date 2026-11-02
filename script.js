@@ -2,6 +2,27 @@ const form = document.querySelector("#checkout-form");
 const billingFields = document.querySelector("#billing-fields");
 const sameAsShipping = document.querySelector("#same-as-shipping");
 const cardFields = document.querySelector("#card-fields");
+const planOptions = {
+  starter: { name: "Starter", price: 4.99 },
+  plus: { name: "Plus", price: 29.99 },
+  premium: { name: "Premium", price: 44.99 },
+};
+const selectedPlanLabel = document.querySelector("#selected-plan");
+const grandTotal = document.querySelector("#grand-total");
+
+function updateSubscriptionSummary() {
+  const selectedPlan = document.querySelector('input[name="plan"]:checked');
+  const plan = planOptions[selectedPlan.value];
+
+  selectedPlanLabel.textContent = `${plan.name} subscription`;
+  grandTotal.textContent = `$${plan.price.toFixed(2)}/month`;
+}
+
+document.querySelectorAll('input[name="plan"]').forEach((radio) => {
+  radio.addEventListener("change", updateSubscriptionSummary);
+});
+
+updateSubscriptionSummary();
 
 sameAsShipping.addEventListener("change", () => {
   billingFields.Hidden = sameAsShipping.checked;
@@ -16,14 +37,6 @@ document.querySelectorAll('input[name="payment"]').forEach((radio) => {
 document.querySelector("#promo-form").addEventListener("submit", (event) => {
   event.preventDefault();
 });
-
-const code = document.querySelector("#promo-code").value.trim().toUpperCase();
-const subtotal = 23;
-const shipping = 4.95;
-const tax = 1.84;
-const discount = code === "DISCOUNT10"? subtotal*0.10:0;
-
-document.querySelector("#grand-total").textContent='$${(subtotal + shipping + tax - discount).toFixed(2)}';
 
 form.addEventListener("submit", (event) => {
   event.preventDefault(); 

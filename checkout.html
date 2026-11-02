@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Checkout</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
@@ -14,6 +14,21 @@
                 <h2>Contact Information</h2>
                 <label>Email
                     <input name="email"type="email" autocomplete="email" required>
+                </label>
+            </section>
+            <section>
+                <h2>Choose your subscription</h2>
+                <label>
+                    <input type="radio" name="plan" value="starter" checked>
+                     — $14.99/month
+                </label>
+                <label>
+                    <input type="radio" name="plan" value="plus">
+                    Plus — $29.99/month
+                </label>
+                <label>
+                    <input type="radio" name="plan" value="premium">
+                    Premium — $44.99/month
                 </label>
             </section>
             <section>
@@ -39,18 +54,17 @@
         </form>
         <aside class="summary">
             <h2>Your order</h2>
-            <!--Itemized items and totals-->
+            <p id="selected-plan">Starter subscription</p>
             <form id="promo-form">
                 <label for="promo-code">Promo code</label>
                 <input id="promo-code">
                 <button>Apply</button>
             </form>
-            <p>Total:<span id="grand-total">$29.79</span></p>
+            <p>Total: <span id="grand-total">$4.99/month</span></p>
         </aside>
     </main>    
 </body>
 </html>
-
 
 
 
