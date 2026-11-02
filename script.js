@@ -3,7 +3,7 @@ const billingFields = document.querySelector("#billing-fields");
 const sameAsShipping = document.querySelector("#same-as-shipping");
 const cardFields = document.querySelector("#card-fields");
 const planOptions = {
-  starter: { name: "Starter", price: 4.99 },
+  starter: { name: "Starter", price: 14.99 },
   plus: { name: "Plus", price: 29.99 },
   premium: { name: "Premium", price: 44.99 },
 };
