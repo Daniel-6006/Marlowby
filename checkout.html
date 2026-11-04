@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Checkout</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
 <body>
@@ -16,37 +16,64 @@
                     <input name="email"type="email" autocomplete="email" required>
                 </label>
             </section>
+                  <div class="subscription-plans mb-5">
+            <div class="row g-4 justify-content-center">
+                <!-- 1 Box Plan -->
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="box p-2 border  h-100">
+                        <p class="fw-bold">Road trip enthusiast- $14.99/Month</p>
+                        <p> From 1 city of your choice, you will randomly receive :</p>
+                        <ul> 
+                            <li>2 recipes for Breakfast, Lunch, & Dinner</li>
+                            <li>2 small peices of art from native artists</li>
+                            <li>1 Record from a city native</li>
+                            <li>1 Souvenir</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 2 Box Plan -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
+                    <div class="box p-2 border h-100">
+                        <p class="fw-bold">Part-time Explorer - $29.99/Month</p>
+                        <p>From 2 cities of your choice, the box includes:</p>
+                        <ul> 
+                            <li>4 recipes for Breakfast, Lunch, & Dinner</li>
+                            <li>4 small peices of art from native artists</li>
+                            <li>2 Records from city natives</li>
+                            <li>2 Souvenirs</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 3 Box Plan -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="box p-2 border  h-100">
+                        <p class="fw-bold">Permanent Navigator - $44.99/Month</p>
+                        <p>From 3 cities of your choice, the box includes:</p>
+                        <ul> 
+                            <li>6 recipes for Breakfast, Lunch, & Dinner</li>
+                            <li>6 small peices of art from native artists</li>
+                            <li>3 Records from city natives</li>
+                            <li>3 Souvenirs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
             <section>
                 <h2>Choose your subscription</h2>
                 <label>
                     <input type="radio" name="plan" value="starter" checked>
                     Road trip enthusiast — $14.99/month
-                    <ul> 
-                        <li>2 recipes for Breakfast, Lunch, & Dinner</li>
-                        <li>2 small peices of art from native artists</li>
-                        <li>1 Record from a city native</li>
-                        <li>1 Souvenir</li>
-                    </ul>
                 </label>
                 <label>
                     <input type="radio" name="plan" value="plus">
                     Part-time explorer — $29.99/month
-                    <ul>
-                        <li>4 recipes for Breakfast, Lunch, & Dinner</li>
-                        <li>4 small peices of art from native artists</li>
-                        <li>2 Records from city natives</li>
-                        <li>2 Souvenirs</li>
-                    </ul>
                 </label>
                 <label>
                     <input type="radio" name="plan" value="premium">
                     Permanent Navigator — $44.99/month
-                    <ul>
-                        <li>6 recipes for Breakfast, Lunch, & Dinner</li>
-                        <li>6 small peices of art from native artists</li>
-                        <li>3 Records from city natives</li>
-                        <li>3 Souvenirs</li>
-                    </ul>
                 </label>
             </section>
             <section>
@@ -78,6 +105,7 @@
                 <input id="promo-code">
                 <button>Apply</button>
             </form>
+            <p id="promo-message" role="status"></p>
             <p>Total: <span id="grand-total"></span></p>
         </aside>
     </main>    
