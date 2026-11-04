@@ -9,16 +9,15 @@ const planOptions = {
 };
 const selectedPlanLabel = document.querySelector("#selected-plan");
 const grandTotal = document.querySelector("#grand-total");
+const promoForm = document.querySelector("#promo-form");
+const promoCodeInput = document.querySelector("#promo-code");
+const promoMessage = document.querySelector("#promo-message");
+let discountRate = 0;
 
 function updateSubscriptionSummary() {
-  let discountRate = 0;
-
-  const promoForm= document.querySelector("#promo-form");
-  const promoCodeInput = document.querySelector("#promo-code");
-  const promoMessage= document.querySelector("#promo-message");
   const selectedPlan = document.querySelector('input[name="plan"]:checked');
   const plan = planOptions[selectedPlan.value];
-  const discountedPrice = plan.price * (1- discountRate);
+  const discountedPrice = plan.price * (1 - discountRate);
 
   selectedPlanLabel.textContent = `${plan.name} subscription`;
   grandTotal.textContent = `$${discountedPrice.toFixed(2)}/month`;
@@ -44,15 +43,15 @@ promoForm.addEventListener("submit", (event) => {
   event.preventDefault();
 
   const code = promoCodeInput.value.trim().toUpperCase();
-  if(code === "save10"){
-    discountRate= 0.1;
-    promoMessage.textContent =" 10% discount applied";
-    updateSubscriptionSummary();
-  }else{
-    discountRate= 0;
-    promoMessage.textContent =" Invalid promo code";
-    updateSubscriptionSummary();
+  if (code === "SAVE10") {
+    discountRate = 0.1;
+    promoMessage.textContent = "10% discount applied.";
+  } else {
+    discountRate = 0;
+    promoMessage.textContent = "Invalid promo code.";
   }
+
+  updateSubscriptionSummary();
 });
 
 form.addEventListener("submit", (event) => {
