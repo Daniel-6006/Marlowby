@@ -18,6 +18,11 @@
 }
 
 
+.pricing .card {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
 /* Above put new changes for css styles*/
 :root {
   --primary: #e8281a;

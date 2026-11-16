@@ -4,6 +4,21 @@ AOS.init({
     offset: 55
 });
 
+
+/* Butons for subscription plans */
+const planButtons = document.querySelectorAll(".pricing .plan-button");
+planButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+        planButtons.forEach((planButton) => {
+            planButton.classList.replace("btn-primary", "btn-outline-primary");
+            planButton.setAttribute("aria-pressed", "false");
+        })
+
+        button.classList.replace("btn-outline-primary","btn-primary"); 
+        button.setAttribute("aria-pressed","true");
+    })
+})
+
 /* NAVBAR SCROLL & ACTIVE LINK  */
 window.addEventListener('scroll', function() {
     document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60);
