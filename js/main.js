@@ -6,18 +6,20 @@ AOS.init({
 
 
 /* Butons for subscription plans */
-const planButtons = document.querySelectorAll(".pricing .plan-button");
-planButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-        planButtons.forEach((planButton) => {
-            planButton.classList.replace("btn-primary", "btn-outline-primary");
-            planButton.setAttribute("aria-pressed", "false");
-        })
+const planButtons = document.querySelector(".pricing" );
 
-        button.classList.replace("btn-outline-primary","btn-primary"); 
-        button.setAttribute("aria-pressed","true");
-    })
-})
+pricingSection.addEventListener("click",(event) => {
+        const button = event.target.closest(".plan.button");
+        if (!button) return;
+
+        pricingSection.querySelectorAll(".plan.button").forEach((planButton)) => {
+            const selected = planButton === button;
+
+            planButton.classList.toggle("btn-primary", selected);
+            planButton.classList.toggle("btn-outline-primary", !selected);
+            planButton.setAttribute("aria-pressed", String(selected));
+        }
+    }
 
 /* NAVBAR SCROLL & ACTIVE LINK  */
 window.addEventListener('scroll', function() {
