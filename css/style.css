@@ -266,7 +266,6 @@ section {
   align-items: center;
   position: relative;
   overflow: hidden;
-
 }
 /* .hbgtxt {
   position: absolute;
@@ -436,10 +435,10 @@ section {
   align-self: center;
 }
 .hcircle {
-  width: 480px;
-  height: 480px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 40% 40%, #fff8f0, #ffe5c8);
+  width: 100%;
+  height: 100%;
+  /* border-radius: 50%; */
+  /* background: radial-gradient(circle at 40% 40%, #fff8f0, #ffe5c8); */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -448,10 +447,10 @@ section {
   box-shadow: 0 28px 76px rgba(232, 40, 26, 0.14);
 }
 .hcircle img {
-  width: 90%;
-  height: 90%;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  border-radius: 50%;
+  /* border-radius: 50%; */
 }
 .fcard {
   position: absolute;
