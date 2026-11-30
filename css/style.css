@@ -1,6 +1,7 @@
 :root {
-  --primary: #e8281a;
+  --primary: #557c78;
   --secondary: #f6a623;
+  --secondary2: #a2bd99;
   --dark: #1a1a1a;
   --green: #2d6a4f;
   --cream: #fff8f0;
@@ -108,7 +109,7 @@ img {
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  background: linear-gradient(135deg, var(--primary), var(--secondary2));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -173,7 +174,7 @@ img {
   color: var(--primary);
 }
 .nav-cta {
-  background: linear-gradient(135deg, var(--primary), #c01e12);
+  background: linear-gradient(135deg, var(--primary), var(--secondary2));
   color: #fff !important;
   border-radius: 8px;
   padding: 10px 20px !important;
@@ -226,7 +227,7 @@ section {
   line-height: 1.8;
 }
 .btn-red {
-  background: linear-gradient(135deg, var(--primary), #c01e12);
+  background: linear-gradient(135deg, var(--primary), var(--secondary2));
   color: #fff;
   border: none;
   border-radius: 50px;
@@ -326,7 +327,7 @@ section {
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  background: linear-gradient(135deg, var(--primary), var(--secondary2));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -345,7 +346,7 @@ section {
   margin-bottom: 18px;
 }
 .htitle .hl {
-  color: var(--primary);
+  color: #bddbb3;
   position: relative;
   display: inline-block;
 }
