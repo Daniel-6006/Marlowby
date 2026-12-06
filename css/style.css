@@ -1243,10 +1243,10 @@ color:#000;
 
 /* ===================== HOURS ===================== */
 #hours {
-background: #bb9557a8;
+background: #709baea8;
 background-image: repeating-linear-gradient(
   45deg,
-  #fff12f67 0,
+  #ffffff67 0,
   #ffffff73 1px,
   transparent 1px,
   transparent 15px 
@@ -1257,7 +1257,7 @@ background-image: repeating-linear-gradient(
   padding-bottom: 100px;
 }
 .hrscard {
-  background-color:#681414af;
+  background-color:#5759cdaf;
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 18px;
   padding: 28px;
@@ -1295,7 +1295,7 @@ background-image: repeating-linear-gradient(
   background: #ff6b6b;
 }
 .hrscta {
-background: radial-gradient(circle at bottom, #f9e4b7c9 0%, #eba030c4 35%, #d94f3ac5 48%, #2b2d42c5 100%);
+background: radial-gradient(circle at bottom, #ffe06e7e 0%, #6f89fb75 35%, #8284ff74 48%, #786ffb78 69%, #845cd97a 100%);
   border-radius: 12px;
   padding: 28px;
   text-align: center;
