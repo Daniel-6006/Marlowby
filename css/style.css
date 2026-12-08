@@ -455,7 +455,7 @@ color:#000;
 }
 .hcircle {
   width: 100%;
-  height: 100%;
+  /* height: 100%; */
   /* border-radius: 50%; */
   /* background: radial-gradient(circle at 40% 40%, #fff8f0, #ffe5c8); */
   display: flex;
@@ -467,8 +467,9 @@ color:#000;
 }
 .hcircle img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
+  display: block;
   /* border-radius: 50%; */
 }
 .fcard {
@@ -2364,10 +2365,10 @@ footer {
 
 /* ===================== RESPONSIVE ===================== */
 @media (max-width: 991px) {
-  .hcircle {
+  /* .hcircle {
     width: 320px;
     height: 320px;
-  }
+  } */
   .fc1,
   .fc2,
   .fc3 {
@@ -2427,10 +2428,10 @@ footer {
   #topbar .top-contact span:last-child {
     display: none;
   }
-  .hcircle {
+  /* .hcircle {
     width: 260px;
     height: 260px;
-  }
+  } */
   /* Hide only hero floating cards, NOT form cards */
   .fcard.fc1,
   .fcard.fc2,
@@ -2464,10 +2465,10 @@ footer {
   }
 }
 @media (max-width: 480px) {
-  .hcircle {
+  /* .hcircle {
     width: 220px;
     height: 220px;
-  }
+  } */
   .htitle {
     font-size: 2.4rem;
   }
