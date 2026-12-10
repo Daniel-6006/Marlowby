@@ -212,7 +212,7 @@ section {
 .slbl {
   font-family: "Dancing Script", cursive;
   font-size: 1.35rem;
-  color: #fa4301;
+  color: #097e36;
   display: block;
   margin-bottom: 4px;
 }
@@ -1315,8 +1315,8 @@ background-image: repeating-linear-gradient(
   border-radius: 50%;
 }
 .hdot.on {
-  background: #94e978;
-  box-shadow: 0 0 7px #4b9e2f;
+  background: #f59f1d;
+  box-shadow: 0 0 7px #f5731d;
 }
 .hdot.off {
   background: #e60808;
@@ -1665,7 +1665,7 @@ background: radial-gradient(circle at bottom, #f9e4b7c9 0%, #eba030c4 35%, #d94f
   background: #F2E6CF
 }
 .ctdark {
-  background: #52724ef1;
+  background: #607a5cf1;
   border-radius: 18px;
   padding: 38px;
   height: 100%;
@@ -1841,7 +1841,7 @@ footer {
   margin-top: 46px;
 }
 .fbot p {
-  color: #ff0404;
+  color: #08a33c;
   font-size: 0.8rem;
   margin: 0;
 }
