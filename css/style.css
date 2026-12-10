@@ -9,6 +9,24 @@
   margin: 5px;
   justify-content: center;
   align-items: center;
+  transition: transform 1s ease;
+  transform: scale(1);
+}
+
+.box:hover {
+  transform: scale(1.25);
+}
+
+
+.pricing .card {
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 1s ease;
+  margin: 15px;
+}
+
+.pricing .card:hover {
+  transform: scale(1.25);
 }
 
 /* Above put new changes for css styles*/
