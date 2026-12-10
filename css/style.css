@@ -135,7 +135,7 @@ img {
   font-family: "Playfair Display", serif;
   font-size: 1.5rem;
   font-weight: 900;
-  color: var(--dark);
+  color: #161616c7;
 }
 .bname span {
   color: var(--primary);
