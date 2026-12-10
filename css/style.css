@@ -433,23 +433,23 @@ color:#000;
   font-family: "Playfair Display", serif;
   font-size: 1.9rem;
   font-weight: 900;
-  color: var(--light);
+  color: #e9f5f3;
   display: block;
   line-height: 1;
 }
 .hstat .snum em {
-  color: var(--primary);
+  color: #9ec2be;
   font-style: normal;
 }
 .hstat small {
   font-size: 0.7rem;
-  color: #557c78;
+  color: #9ec2be;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
 .sdiv {
   width: 1px;
-  background: #557c78;
+  background: #9ec2be;
   height: 38px;
   align-self: center;
 }
@@ -524,7 +524,7 @@ color:#000;
   color: var(--secondary);
 }
 .fcoi.g {
-  background: #a2bd9957;
+  background: #44f80857;
   color: var(--green);
 }
 .fcnum {
