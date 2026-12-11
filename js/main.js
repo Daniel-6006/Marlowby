@@ -292,23 +292,6 @@ document.getElementById('mpAddCart').addEventListener('click', function() {
 });
 
 
-document.getElementById('resBtn').addEventListener('click', function() {
-    var btn = this;
-    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Booking...';
-    btn.disabled = true;
-    setTimeout(function() {
-        btn.innerHTML = '<i class="fas fa-calendar-check"></i> Confirm Reservation';
-        btn.disabled = false;
-        var ok = document.getElementById('resOk');
-        ok.style.display = 'block';
-        ok.scrollIntoView({
-            behavior: 'smooth',
-            block: 'nearest'
-        });
-    }, 1500);
-});
-
-
 document.getElementById('ctcBtn').addEventListener('click', function() {
     var btn = this;
     btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
