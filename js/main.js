@@ -189,8 +189,6 @@ function openMenuPop(card) {
     var cat = card.getAttribute('data-cat');
     var rating = parseFloat(card.getAttribute('data-rating'));
     var reviews = card.getAttribute('data-reviews');
-    var cal = card.getAttribute('data-cal');
-    var time = card.getAttribute('data-time');
     var desc = card.getAttribute('data-desc');
     var tags = card.getAttribute('data-tags') || '';
 
@@ -205,11 +203,6 @@ function openMenuPop(card) {
         ' <span style="color:#bbb;font-size:.78rem;">' + rating + ' (' + reviews + ' reviews)</span>';
 
     document.getElementById('mpDesc').textContent = desc;
-
-    document.getElementById('mpMeta').innerHTML =
-        '<div class="mpm"><div class="mpmv">' + cal + ' kcal</div><div class="mpml">Calories</div></div>' +
-        '<div class="mpm"><div class="mpmv">' + time + ' min</div><div class="mpml">Prep Time</div></div>' +
-        '<div class="mpm"><div class="mpmv">' + rating + '/5</div><div class="mpml">Rating</div></div>';
 
     document.getElementById('mpTags').innerHTML =
         tags.split(',').filter(Boolean).map(function(t) {
