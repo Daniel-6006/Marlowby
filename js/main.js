@@ -239,14 +239,6 @@ document.querySelectorAll('.mcard').forEach(function(card) {
     });
 });
 
-// + button  open popup (stop propagation to avoid double firing)
-document.querySelectorAll('.madd').forEach(function(btn) {
-    btn.addEventListener('click', function(e) {
-        e.stopPropagation();
-        openMenuPop(this.closest('.mcard'));
-    });
-});
-
 // Heart toggle (no popup)
 document.querySelectorAll('.mhrt').forEach(function(btn) {
     btn.addEventListener('click', function(e) {
