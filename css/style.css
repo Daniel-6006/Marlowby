@@ -23,6 +23,7 @@
   overflow: hidden;
   transition: transform 1s ease;
   margin: 15px;
+  height: 100%;
 }
 
 .pricing .card:hover {
@@ -1483,17 +1484,6 @@ background: radial-gradient(circle at bottom, #f9e4b7c9 0%, #eba030c4 35%, #d94f
 }
 .bltit a:hover {
   color: var(--primary);
-}
-.blmeta {
-  display: flex;
-  gap: 14px;
-  font-size: 0.76rem;
-  color: #c7c2b9;
-  margin-bottom: 13px;
-}
-.blmeta i {
-  color: var(--primary);
-  margin-right: 3px;
 }
 
 /* ===================== NEWSLETTER ===================== */
