@@ -216,9 +216,6 @@ function openMenuPop(card) {
             return '<span class="mptag">' + t.trim() + '</span>';
         }).join('');
 
-    document.getElementById('mpAddCart').innerHTML = '<i class="fas fa-shopping-cart"></i> Add to Cart';
-    document.getElementById('mpAddCart').style.background = '';
-
     menuPop.classList.add('open');
     document.body.style.overflow = 'hidden';
 }
@@ -251,21 +248,6 @@ function closeMenuPop() {
     menuPop.classList.remove('open');
     document.body.style.overflow = '';
 }
-
-// Add to cart button
-document.getElementById('mpAddCart').addEventListener('click', function() {
-    var cnt = parseInt(document.getElementById('cartCount').textContent) + 1;
-    document.getElementById('cartCount').textContent = cnt;
-    this.innerHTML = '<i class="fas fa-check"></i> Added to Cart!';
-    this.style.background = 'linear-gradient(135deg,var(--green),#1a4a35)';
-    var self = this;
-    setTimeout(function() {
-        closeMenuPop();
-        self.innerHTML = '<i class="fas fa-shopping-cart"></i> Add to Cart';
-        self.style.background = '';
-    }, 1000);
-});
-
 
 document.getElementById('ctcBtn').addEventListener('click', function() {
     var btn = this;

@@ -572,10 +572,12 @@ color:#000;
 .mqitem {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
   color: #c2d3bc;
   font-size: 0.86rem;
   font-weight: 500;
+  flex: 0 0 150px;
 }
 .mqitem i {
   color: #b8aea9;
@@ -2156,27 +2158,6 @@ footer {
   padding: 3px 11px;
   font-size: 0.73rem;
   font-weight: 600;
-}
-.mpaddcart {
-  width: 100%;
-  background: linear-gradient(135deg, var(--primary), #ff0faf);
-  color: #fff;
-  border: none;
-  border-radius: 12px;
-  padding: 15px;
-  font-size: 0.96rem;
-  font-weight: 700;
-  cursor: pointer;
-  font-family: "Poppins", sans-serif;
-  transition: 0.3s;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-}
-.mpaddcart:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 28px rgb(232, 26, 198);
 }
 
 /* --- FIX 7: GALLERY POPUP --- */
