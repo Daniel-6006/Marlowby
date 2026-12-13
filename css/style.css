@@ -863,19 +863,6 @@ color:#000;
   align-items: center;
   justify-content: space-between;
 }
-.mprice {
-  font-size: 1.25rem;
-  font-weight: 800;
-  color: var(--primary);
-  font-family: "Playfair Display", serif;
-}
-.mprice small {
-  font-size: 0.72rem;
-  font-weight: 400;
-  color: #343B35;
-  text-decoration: line-through;
-  margin-left: 5px;
-}
 .mstars {
   font-size: 0.73rem;
   color: var(--secondary);
