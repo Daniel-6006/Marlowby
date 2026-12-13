@@ -796,29 +796,10 @@ color:#000;
 .mcard:hover .mimg img {
   transform: scale(1.09);
 }
-.mbdg {
-  position: absolute;
-  top: 13px;
-  left: 13px;
-  background: var(--primary);
-  color: #f8f0e0;
-  border-radius: 7px;
-  padding: 3px 11px;
-  font-size: 0.7rem;
-  font-weight: 700;
-}
-.mbdg.new {
-  background: var(--green);
-}
-.mbdg.hot {
-  background: var(--secondary);
-  color: var(--dark);
-}
-/* FIX 4 â€” Heart & Plus buttons stop propagation */
 .mhrt {
   position: absolute;
   top: 13px;
-  right: 13px;
+  left: 13px;
   width: 33px;
   height: 33px;
   border-radius: 50%;
@@ -1557,23 +1538,6 @@ background: radial-gradient(circle at bottom, #f9e4b7c9 0%, #eba030c4 35%, #d94f
   color: var(--primary);
   margin-right: 3px;
 }
-.blmore {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--primary);
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-}
-.blmore i {
-  transition: 0.3s;
-}
-.blmore:hover {
-  color: var(--dark);
-}
-.blmore:hover i {
-  transform: translateX(5px);
-}
 
 /* ===================== NEWSLETTER ===================== */
 #newsletter {
@@ -2158,19 +2122,6 @@ footer {
   line-height: 1.8;
   margin-bottom: 18px;
 }
-#mpPrice {
-  font-size: 1.9rem;
-  font-weight: 900;
-  color: var(--primary);
-  margin-bottom: 14px;
-  font-family: "Playfair Display", serif;
-}
-#mpPrice small {
-  font-size: 0.95rem;
-  color: #ccc;
-  text-decoration: line-through;
-  margin-left: 7px;
-}
 .mpmeta {
   display: flex;
   gap: 12px;
@@ -2191,38 +2142,6 @@ footer {
 .mpml {
   font-size: 0.68rem;
   color: #bbb;
-}
-.mpqty {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  margin-bottom: 18px;
-}
-.mpqbtn {
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  border: 2px solid var(--primary);
-  background: transparent;
-  color: var(--primary);
-  font-size: 1.05rem;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: 0.3s;
-  font-weight: 700;
-}
-.mpqbtn:hover {
-  background: var(--primary);
-  color: #fff;
-}
-.mpqnum {
-  font-size: 1.15rem;
-  font-weight: 700;
-  color: var(--dark);
-  min-width: 30px;
-  text-align: center;
 }
 .mptags {
   display: flex;

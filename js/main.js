@@ -183,14 +183,10 @@ document.querySelectorAll('.catcard').forEach(function(card) {
 
 
 var menuPop = document.getElementById('menuPop');
-var mpQty = 1;
-
 function openMenuPop(card) {
     var img = card.getAttribute('data-img');
     var title = card.getAttribute('data-title');
     var cat = card.getAttribute('data-cat');
-    var price = card.getAttribute('data-price');
-    var old = card.getAttribute('data-old');
     var rating = parseFloat(card.getAttribute('data-rating'));
     var reviews = card.getAttribute('data-reviews');
     var cal = card.getAttribute('data-cal');
@@ -210,9 +206,6 @@ function openMenuPop(card) {
 
     document.getElementById('mpDesc').textContent = desc;
 
-    document.getElementById('mpPrice').innerHTML =
-        price + (old ? '<small style="color:#ccc;text-decoration:line-through;margin-left:8px;font-size:1rem;">' + old + '</small>' : '');
-
     document.getElementById('mpMeta').innerHTML =
         '<div class="mpm"><div class="mpmv">' + cal + ' kcal</div><div class="mpml">Calories</div></div>' +
         '<div class="mpm"><div class="mpmv">' + time + ' min</div><div class="mpml">Prep Time</div></div>' +
@@ -223,8 +216,6 @@ function openMenuPop(card) {
             return '<span class="mptag">' + t.trim() + '</span>';
         }).join('');
 
-    mpQty = 1;
-    document.getElementById('mpQnum').textContent = 1;
     document.getElementById('mpAddCart').innerHTML = '<i class="fas fa-shopping-cart"></i> Add to Cart';
     document.getElementById('mpAddCart').style.background = '';
 
@@ -261,17 +252,9 @@ function closeMenuPop() {
     document.body.style.overflow = '';
 }
 
-// Qty +/-
-document.getElementById('mpPlus').addEventListener('click', function() {
-    document.getElementById('mpQnum').textContent = ++mpQty;
-});
-document.getElementById('mpMinus').addEventListener('click', function() {
-    if (mpQty > 1) document.getElementById('mpQnum').textContent = --mpQty;
-});
-
 // Add to cart button
 document.getElementById('mpAddCart').addEventListener('click', function() {
-    var cnt = parseInt(document.getElementById('cartCount').textContent) + mpQty;
+    var cnt = parseInt(document.getElementById('cartCount').textContent) + 1;
     document.getElementById('cartCount').textContent = cnt;
     this.innerHTML = '<i class="fas fa-check"></i> Added to Cart!';
     this.style.background = 'linear-gradient(135deg,var(--green),#1a4a35)';
