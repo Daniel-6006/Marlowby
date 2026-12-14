@@ -1208,10 +1208,10 @@ color:#000;
 
 /* ===================== HOURS ===================== */
 #hours {
-background: #bb9557a8;
+background: #ffe2b4a8;
 background-image: repeating-linear-gradient(
   45deg,
-  #fff12f67 0,
+  #ba8439ad 0,
   #ffffff73 1px,
   transparent 1px,
   transparent 15px 
@@ -1222,7 +1222,7 @@ background-image: repeating-linear-gradient(
   padding-bottom: 100px;
 }
 .hrscard {
-  background-color:#681414af;
+  background: linear-gradient(to right, #5a77b5d2, #e9bc93d2);
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 18px;
   padding: 28px;
@@ -1231,8 +1231,6 @@ background-image: repeating-linear-gradient(
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
   padding: 13px 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.09);
 }
@@ -1243,15 +1241,11 @@ background-image: repeating-linear-gradient(
   color: #f8efdf;
   font-size: 0.9rem;
   font-weight: 500;
-  flex-shrink: 0;
 }
 .hrstime {
   color: #fffdf9;
   font-weight: 700;
   font-size: 0.9rem;
-  margin-left: auto;
-  text-align: right;
-  min-width: 0;
 }
 .hdot {
   width: 7px;
@@ -1266,7 +1260,7 @@ background-image: repeating-linear-gradient(
   background: #e60808;
 }
 .hrscta {
-background: radial-gradient(circle at bottom, #f9e4b7c9 0%, #eba030c4 35%, #d94f3ac5 48%, #2b2d42c5 100%);
+background-color: #c09436d1;
   border-radius: 12px;
   padding: 28px;
   text-align: center;
@@ -1281,6 +1275,21 @@ background: radial-gradient(circle at bottom, #f9e4b7c9 0%, #eba030c4 35%, #d94f
   color: #f8efdf;
   font-size: 0.86rem;
   margin: 9px 0 18px;
+}
+.btnw {
+  background: #f8efdf;
+  color: var(--primary);
+  border-radius: 50px;
+  padding: 11px 28px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  display: inline-block;
+  transition: 0.3s;
+}
+.btnw:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px #736684a9;
+  color: var(--primary);
 }
 .center{
   font-size: 30px; 
