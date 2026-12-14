@@ -167,7 +167,7 @@ span {
 .navbar-nav .nav-link {
   font-size: 0.87rem;
   font-weight: 500;
-  color: #333 !important;
+  color: #ffffff !important;
   padding: 26px 13px !important;
   position: relative;
 }
@@ -188,7 +188,7 @@ span {
   width: 55%;
 }
 .navbar-nav .nav-link:hover {
-  color: var(--primary) !important;
+  color: #bddbb3 !important;
 }
 /* FIX 1 â€” Search btn in navbar */
 #navSearchBtn {
@@ -403,7 +403,7 @@ color:#000;
   line-height: 1.8;
   max-width: 470px;
   margin-bottom: 30px;
-  background-color:darkgray;
+  background-color:rgb(255, 255, 255);
   border-radius: 10px;
   text-align:center;
 }
@@ -427,14 +427,18 @@ color:#000;
 }
 .hstat small {
   font-size: 0.7rem;
-  color: #fff;
-  background-color:#7a7a7a;
+  color: #557c78;
+  background-color: #ffffff;
   text-transform: uppercase;
   letter-spacing: 1px;
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
 }
+
 .sdiv {
   width: 1px;
-  background: #557c78;
+  background: #557c5a;
   height: 38px;
   align-self: center;
 }
@@ -1260,7 +1264,7 @@ background-image: repeating-linear-gradient(
   background: #e60808;
 }
 .hrscta {
-background-color: #c09436d1;
+background-color: #8793e2d1;
   border-radius: 12px;
   padding: 28px;
   text-align: center;
